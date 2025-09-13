@@ -47,7 +47,7 @@ const Values = () => {
                     <h3 className="text-2xl font-display font-bold mb-4 text-gold">
                       Our Goals
                     </h3>
-                    <p className="text-lg leading-relaxed opacity-90">
+                    <p className="text-lg text-gray-300 leading-relaxed opacity-90">
                       Embracing the Legal Profession as the Sentinel of Rights, the Vanguard of the Rule of Law, 
                       and the Defenders of Justice. These are the unwavering pillars of our judicial legacy, 
                       stalwart as virtue, as ageless as justice, and as essential as a stronghold.
@@ -67,7 +67,7 @@ const Values = () => {
                     <h3 className="text-2xl font-display font-bold mb-4 text-gold">
                       Our Values
                     </h3>
-                    <p className="text-lg leading-relaxed opacity-90">
+                    <p className="text-lg text-gray-300 leading-relaxed opacity-90">
                       Championing the autonomy of the legal profession is the cornerstone of upholding justice. 
                       Drawing from our wealth of legal and professional experience since 1987, 
                       we pave the way for a robust and principled professional journey.

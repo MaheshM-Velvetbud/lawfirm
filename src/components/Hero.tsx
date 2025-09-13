@@ -68,7 +68,7 @@ const Hero = () => {
             <Button
               size="lg"
               variant="outline"
-              className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm text-lg px-8 py-6"
+              className="border-white/30  bg-black text-white hover:bg-white/10 backdrop-blur-sm text-lg px-8 py-6"
               onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Learn More About Us

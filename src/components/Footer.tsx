@@ -51,7 +51,7 @@ const Footer = () => {
                 </Button>
                 <Button 
                   variant="outline"
-                  className="border-white/30 text-white hover:bg-white/10"
+                  className="border-white/30 text-green-400 hover:bg-white/10"
                   onClick={() => window.open('https://wa.me/+96899507275', '_blank')}
                 >
                   <MessageCircle className="mr-2 w-4 h-4" />
@@ -112,7 +112,7 @@ const Footer = () => {
                   <MessageCircle className="w-6 h-6 text-gold" />
                 </div>
                 <div>
-                  <p className="font-semibold">WhatsApp</p>
+                  <p className="font-semibold text-green-500">WhatsApp</p>
                   <p className="opacity-80">+968 99507275</p>
                 </div>
               </div>

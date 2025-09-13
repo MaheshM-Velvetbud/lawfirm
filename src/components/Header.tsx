@@ -23,7 +23,7 @@ const Header = () => {
 
   return (
     <header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all bg-white duration-500 ${
         isScrolled 
           ? 'bg-white/95 backdrop-blur-md shadow-elegant border-b border-border' 
           : 'bg-transparent'
@@ -33,13 +33,15 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-gradient-gold rounded-lg flex items-center justify-center">
-              <span className="text-white font-display font-bold text-xl">R</span>
-            </div>
-            <div>
-              <h1 className="text-xl font-display font-bold text-primary">RAK</h1>
-              <p className="text-sm text-muted-foreground">Law Firm</p>
-            </div>
+           
+              <div className="w-22 h-12">
+        <img 
+          src="/headerlogo.png" 
+          alt="RAK Law Firm Logo" 
+          className="w-full h-full object-contain"
+        />
+      </div>
+         
           </div>
 
           {/* Desktop Navigation */}
@@ -63,7 +65,7 @@ const Header = () => {
             </div>
             <Button 
               size="lg"
-              className="bg-gradient-gold text-white hover:shadow-gold-glow transition-all duration-300"
+              className="bg-gray-500 text-white hover:shadow-gold-glow transition-all duration-300"
               onClick={() => window.open('https://booking.rajbasso.com/', '_blank')}
             >
               Book Appointment
